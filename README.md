@@ -13,14 +13,13 @@ I'm currently seeking a high school internship where I can learn from experience
 
 
 ### FRC Robotics
-
+Our team was on the 1st-place alliance for Smoky Mountain Regional in 2026.
 I am on the RAD Robotics Team 7111 out of Huntsville. 
 - Operator for our Drive Team
 - Pit Team for Competition
 - Mechanical Team. 
 
 This summer, I took classes focused on CAD, autonomous and vision software, coding, and electrical systems.
-Our team was on the 1st-place alliance for Smoky Mountain Regional.
 
 ### Science Olympiad
 
@@ -33,17 +32,21 @@ I compete in:
 - Forensics
 - Chemistry Lab
 
-  Last year, I received top 3 individual medals in Remote Sensing, Scrambler (engineering build), and Experimental Design. Overall, our team placed 4th out of 35 teams in the state competition. This year, I am president of our Div C (high school) team and also coach our existing Div B (middle school team). 
+Last year, I received top 3 individual medals in Remote Sensing, Scrambler (engineering build), and Experimental Design.
+
+**Overall in 2026**, our team placed 4th out of 35 teams in the state competition. 
+**This year** I am president of our Div C (high school) team and also coach our existing Div B (middle school team). 
 
 ### My goals for 2026-2027 include:
 - Building stronger programming skills
 - Improving engineering and CAD design skills
 - Turning ideas into tested, reliable prototypes
+  
 
 ## Contact
 
 [![Email](https://img.shields.io/badge/Email-maddieyouso@gmail.com-blue?style=flat-square&logo=gmail)](mailto:maddieyouso@gmail.com)
-
+## Knowledge
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
@@ -58,4 +61,11 @@ I compete in:
 ![CTRE Phoenix](https://img.shields.io/badge/CTRE-Phoenix-CC0000?style=for-the-badge)
 ![AdvantageScope](https://img.shields.io/badge/AdvantageScope-Robotics-555555?style=for-the-badge)
 ![Onshape](https://img.shields.io/badge/Onshape-1B5FAA?style=for-the-badge&logo=onshape&logoColor=white)
+
+## Working on/Interest in:
+![Aerospace](https://img.shields.io/badge/Aerospace_Engineering-0B1F3A?style=for-the-badge&logoColor=white)
+![Satellite Systems](https://img.shields.io/badge/Satellite_Systems-1769AA?style=for-the-badge)
+![Orbital Mechanics](https://img.shields.io/badge/Orbital_Mechanics-1769AA?style=for-the-badge)
+![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-0B1F3A?style=for-the-badge)
+
 
