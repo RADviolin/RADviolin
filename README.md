@@ -10,6 +10,7 @@ I'm currently seeking a high school internship where I can learn from experience
 - **Programming:** Java, Python, and Arduino C++ (starting JavaScript)
 - **Science and engineering:** Applied problem solving through Science Olympiad Division C
 - **Teamwork:** Collaborating on technical challenges and communicating ideas
+-  **Leadership** President of our HS Science Olympiad team and coach of our MS Team
 
 
 ### FRC Robotics
@@ -17,7 +18,7 @@ Our team was on the 1st-place alliance for Smoky Mountain Regional in 2026.
 I am on the RAD Robotics Team 7111 out of Huntsville. 
 - Operator for our Drive Team
 - Pit Team for Competition
-- Mechanical Team. 
+- Mechanical Team
 
 This summer, I took classes focused on CAD, autonomous and vision software, coding, and electrical systems.
 
