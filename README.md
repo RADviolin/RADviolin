@@ -10,11 +10,11 @@ I'm currently seeking a high school internship where I can learn from experience
 - **Programming:** Java, Python, and Arduino C++ (starting JavaScript)
 - **Science and engineering:** Applied problem solving through Science Olympiad Division C
 - **Teamwork:** Collaborating on technical challenges and communicating ideas
--  **Leadership** President of our HS Science Olympiad team and coach of our MS Team
+-  **Leadership:** President of our HS Science Olympiad team and coach of our MS Team
 
 
 ### FRC Robotics
-Our team was on the 1st-place alliance for Smoky Mountain Regional in 2026.
+Our team was on the 1st-place alliance for Smoky Mountain Regional in 2026 out of over 40 teams from around the US.
 I am on the RAD Robotics Team 7111 out of Huntsville. 
 - Operator for our Drive Team
 - Pit Team for Competition
@@ -48,26 +48,26 @@ Last year, I received top 3 individual medals in Remote Sensing, Scrambler (engi
 ## Contact
 
 [![Email](https://img.shields.io/badge/Email-maddieyouso@gmail.com-blue?style=flat-square&logo=gmail)](mailto:maddieyouso@gmail.com)
-## Knowledge
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+## Knowledge Base
+![Java](https://img.shields.io/badge/Java-11557C?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-11557C?style=for-the-badge&logo=arduino&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-11557C?style=for-the-badge&logo=mathworks&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-11557C?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-11557C?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-11557C?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-![WPILib](https://img.shields.io/badge/WPILib-FRC-0066B3?style=for-the-badge)
-![REV Robotics](https://img.shields.io/badge/REV%20Robotics-000000?style=for-the-badge)
-![CTRE Phoenix](https://img.shields.io/badge/CTRE-Phoenix-CC0000?style=for-the-badge)
-![AdvantageScope](https://img.shields.io/badge/AdvantageScope-Robotics-555555?style=for-the-badge)
-![Onshape](https://img.shields.io/badge/Onshape-1B5FAA?style=for-the-badge&logo=onshape&logoColor=white)
+![WPILib](https://img.shields.io/badge/WPILib-FRC-11557C?style=for-the-badge)
+![REV Robotics](https://img.shields.io/badge/REV%20Robotics-11557C?style=for-the-badge)
+![CTRE Phoenix](https://img.shields.io/badge/CTRE-Phoenix-11557C?style=for-the-badge)
+![AdvantageScope](https://img.shields.io/badge/AdvantageScope-Robotics-11557C?style=for-the-badge)
+![Onshape](https://img.shields.io/badge/Onshape-11557C?style=for-the-badge&logo=onshape&logoColor=white)
 
 ## Working on/Interest in:
 ![Aerospace](https://img.shields.io/badge/Aerospace_Engineering-0B1F3A?style=for-the-badge&logoColor=white)
-![Satellite Systems](https://img.shields.io/badge/Satellite_Systems-1769AA?style=for-the-badge)
-![Orbital Mechanics](https://img.shields.io/badge/Orbital_Mechanics-1769AA?style=for-the-badge)
+![Satellite Systems](https://img.shields.io/badge/Satellite_Systems-0B1F3A?style=for-the-badge)
+![Orbital Mechanics](https://img.shields.io/badge/Orbital_Mechanics-0B1F3A?style=for-the-badge)
 ![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-0B1F3A?style=for-the-badge)
 
 
