@@ -35,7 +35,8 @@ I compete in:
 Last year, I received top 3 individual medals in Remote Sensing, Scrambler (engineering build), and Experimental Design.
 
 **Overall in 2026**, our team placed 4th out of 35 teams in the state competition. 
-**This year** I am president of our Div C (high school) team and also coach our existing Div B (middle school team). 
+
+**2026-2027** I am president of our Div C (high school) team and also coach our existing Div B (middle school team). 
 
 ### My goals for 2026-2027 include:
 - Building stronger programming skills
