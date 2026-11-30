@@ -7,7 +7,7 @@ I'm currently seeking a high school internship where I can learn from experience
 
 
 - **Robotics:** Mechanical design, CAD, programming, and prototyping with FRC Team 7111
-- **Programming:** Java, Python, and Arduino C++ (starting JavaScript)
+- **Programming:** MATLAB, Java, Python, and Arduino C++ (starting JavaScript)
 - **Science and engineering:** Applied problem solving through Science Olympiad Division C
 - **Teamwork:** Collaborating on technical challenges and communicating ideas
 -  **Leadership:** President of our HS Science Olympiad team and coach of our MS Team
