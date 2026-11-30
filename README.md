@@ -40,6 +40,7 @@ Last year, I received top 3 individual medals in Remote Sensing, Scrambler (engi
 **2026-2027** I am president of our Div C (high school) team and also coach our existing Div B (middle school team). 
 
 ### My goals for 2026-2027 include:
+- Become NAR Junior L1 certified
 - Building stronger programming skills
 - Improving engineering and CAD design skills
 - Turning ideas into tested, reliable prototypes
@@ -69,5 +70,7 @@ Last year, I received top 3 individual medals in Remote Sensing, Scrambler (engi
 ![Satellite Systems](https://img.shields.io/badge/Satellite_Systems-0B1F3A?style=for-the-badge)
 ![Orbital Mechanics](https://img.shields.io/badge/Orbital_Mechanics-0B1F3A?style=for-the-badge)
 ![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-0B1F3A?style=for-the-badge)
+[![NAR Member](https://img.shields.io/badge/NAR-Member%20%7C%20Junior%20L1%20Candidate-0B1F3A?style=for-the-badge&logo=rocket&logoColor=white)](https://www.nar.org/) 
+
 
 
