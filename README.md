@@ -14,8 +14,8 @@ I'm currently seeking a high school internship where I can learn from experience
 
 
 ### FRC Robotics
-Our team was on the 1st-place alliance for Smoky Mountain Regional in 2026 out of over 40 teams from around the US.
-I am on the RAD Robotics Team 7111 out of Huntsville. 
+I am a member of RAD Robotics Team 7111 out of Huntsville. 
+Our team made the 1st-place alliance for Smoky Mountain Regional in 2026 out of over 40 teams from around the US.
 - Operator for our Drive Team
 - Pit Team for Competition
 - Mechanical Team
@@ -35,12 +35,12 @@ I compete in:
 
 Last year, I received top 3 individual medals in Remote Sensing, Scrambler (engineering build), and Experimental Design.
 
-**Overall in 2026**, our team placed 4th out of 35 teams in the state competition. 
+**Overall in 2026** our team placed 4th out of 35 teams in the state competition. 
 
 **2026-2027** I am president of our Div C (high school) team and also coach our existing Div B (middle school team). 
 
 ### My goals for 2026-2027 include:
-- Become NAR Junior L1 certified
+- Become NAR Junior L1 certified in high-powered rocketry
 - Building stronger programming skills
 - Improving engineering and CAD design skills
 - Turning ideas into tested, reliable prototypes
