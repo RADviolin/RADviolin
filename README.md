@@ -58,6 +58,7 @@ Last year, I received top 3 individual medals in Remote Sensing, Scrambler (engi
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-11557C?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-11557C?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-Onramp-orange?style=for-the-badge&logo=mathworks)
 
 ![WPILib](https://img.shields.io/badge/WPILib-FRC-11557C?style=for-the-badge)
 ![REV Robotics](https://img.shields.io/badge/REV%20Robotics-11557C?style=for-the-badge)
