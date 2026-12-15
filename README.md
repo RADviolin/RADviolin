@@ -41,7 +41,7 @@ Last year, I received top 3 individual medals in Remote Sensing, Scrambler (engi
 
 ### My goals for 2026-2027 include:
 - Become NAR Junior L1 certified in high-powered rocketry
-- Building stronger programming skills
+- Continue to work on programming skills
 - Improving engineering and CAD design skills
 - Turning ideas into tested, reliable prototypes
   
