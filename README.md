@@ -49,6 +49,19 @@ Last year, I received top 3 individual medals in Remote Sensing, Scrambler (engi
 ## Contact
 
 [![Email](https://img.shields.io/badge/Email-maddieyouso@gmail.com-blue?style=flat-square&logo=gmail)](mailto:maddieyouso@gmail.com)
+
+## Skills
+
+| Skill | Where I used it |
+|---|---|
+| Python, NumPy, Matplotlib | [Space_Satellites_Py](https://github.com/RADviolin/Space_Satellites_Py): satellite path tracker |
+| Arduino C++ | [SciOly-EV](https://github.com/RADviolin/SciOly-EV): autonomous electric vehicle control |
+| Java, WPILib | [MY_practice](https://github.com/RADviolin/MY_practice): swerve module and robot arm state machine |
+| Onshape CAD, 3D printing | [seeder_spreader_plate](https://github.com/RADviolin/seeder_spreader_plate): reverse-engineered replacement part |
+| Onshape CAD | [SciOlyBuild_Design_for_DivB](https://github.com/RADviolin/SciOlyBuild_Design_for_DivB): Div B build parts |
+
+**Currently learning:** JavaScript, high-powered rocketry (working toward NAR Junior L1)
+
 ## Knowledge Base
 ![Java](https://img.shields.io/badge/Java-11557C?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-11557C?style=for-the-badge&logo=python&logoColor=white)
