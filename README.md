@@ -1,9 +1,8 @@
  
  ## RADviolin
-### Aspiring Aerospace & Robotics Engineer
-I'm a high school student interested in engineering, programming, and solving real-world problems through hands-on projects.
-Interested in aerospace engineering, autonomous systems, engineering design and development, robotics, and remote sensing.
-I'm currently seeking a high school internship where I can learn from experienced engineers and contribute enthusiasm, curiosity, and growing technical skills.
+### Aspiring Aerospace Engineer | Robotics | Python | Satellite Systems
+
+Interested in aerospace engineering, satellite technology, remote sensing, and autonomous systems. I enjoy exploring engineering concepts through independent programming projects, competitive robotics, and Science Olympiad.
 
 
 - **Robotics:** Mechanical design, CAD, programming, and prototyping with FRC Team 7111
@@ -45,7 +44,9 @@ I received top 3 individual medals in Remote Sensing, Scrambler (engineering bui
 - Become NAR Junior L1 certified in high-powered rocketry
 - Continue to work on programming skills
 - Improving engineering and CAD design skills
-- Turning ideas into tested, reliable prototypes
+- Finishing Simulink and Java courses
+- Python Cisco Certification
+- Turning ideas into prototypes and then successful systems
   
 
 ## Contact
@@ -56,11 +57,11 @@ I received top 3 individual medals in Remote Sensing, Scrambler (engineering bui
 
 | Skill | Where I used it |
 |---|---|
-| Python, NumPy, Matplotlib | [Space_Satellites_Py](https://github.com/RADviolin/Space_Satellites_Py): satellite path tracker |
+| Python, NumPy, CelesTrak, SkyField, Matplotlib | [Space_Satellites_Py](https://github.com/RADviolin/Space_Satellites_Py): satellite path tracker |
 | Arduino C++ | [SciOly-EV](https://github.com/RADviolin/SciOly-EV): autonomous electric vehicle control |
 | Java, WPILib | [MY_practice](https://github.com/RADviolin/MY_practice): swerve module and robot arm state machine |
 | Onshape CAD, 3D printing | [seeder_spreader_plate](https://github.com/RADviolin/seeder_spreader_plate): reverse-engineered replacement part |
-| Onshape CAD | [SciOlyBuild_Design_for_DivB](https://github.com/RADviolin/SciOlyBuild_Design_for_DivB): Div B build parts |
+| Onshape CAD, 3D printing | [SciOlyBuild_Design_for_DivB](https://github.com/RADviolin/SciOlyBuild_Design_for_DivB): Div B build parts |
 
 **Currently learning:** JavaScript, high-powered rocketry (working toward NAR Junior L1)
 
