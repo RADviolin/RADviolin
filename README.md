@@ -2,11 +2,11 @@
  ## RADviolin
 ### Aspiring Aerospace Engineer | Robotics | Python | Satellite Systems
 
-Interested in aerospace engineering, satellite technology, remote sensing, and autonomous systems. I enjoy exploring engineering concepts through independent programming projects, competitive robotics, and Science Olympiad.
+Interested in aerospace engineering, satellite technology, remote sensing, and autonomous systems. I enjoy exploring engineering concepts through independent projects, competitive robotics, and Science Olympiad.
 
 
 - **Robotics:** Mechanical design, CAD, programming, and prototyping with FRC Team 7111
-- **Programming:** MATLAB, Java, Python, and Arduino C++ (starting JavaScript)
+- **Programming:** MATLAB, Java, Python, and Arduino C++ (starting JavaScript and Simulink)
 - **Science and engineering:** Applied problem solving through Science Olympiad Division C
 - **Teamwork:** Collaborating on technical challenges and communicating ideas
 -  **Leadership:** President of our HS Science Olympiad team and coach of our MS Team
